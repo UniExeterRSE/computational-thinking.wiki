@@ -2,8 +2,7 @@
 
 ## Jeannette M Wing, 2016 [Computational thinking 10 years later](https://www.microsoft.com/en-us/research/blog/computational-thinking-10-years-later/) Includes link to 2006 article.
 
-_Computational thinking involves solving prob-
-lems, designing systems, and understanding human
+_Computational thinking involves solving problems, designing systems, and understanding human
 behavior, by drawing on the concepts fundamental
 to computer science. Computational thinking
 includes a range of mental tools that reflect the
