@@ -11,11 +11,11 @@ breadth of the field of computer science._
 
 ## Naomi Alderman, 2015 [Ways of thinking](https://www.bbc.co.uk/programmes/b05pl2rx)  AUDIO
 
-_Author Naomi Alderman discovers her latent ability to contribute to our digital future. In the early days of computers, only ultra-logical reductionist thinkers could participate.
+_Author Naomi Alderman discovers her latent ability to contribute to our digital future. In the early days of computers, only ultra-logical reductionist thinkers could participate._
 
-Amateurs were easily frustrated by computers that seemed to lack common sense. 40 years on, it's a very different story. You don't have to think in 1s and 0s to be a digital creative.
+_Amateurs were easily frustrated by computers that seemed to lack common sense. 40 years on, it's a very different story. You don't have to think in 1s and 0s to be a digital creative._
 
-Naomi already writes storylines for computer games but she has left the coding to others. Now she finds out if she could do it. _
+_Naomi already writes storylines for computer games but she has left the coding to others. Now she finds out if she could do it._
 
 
 
