@@ -13,7 +13,9 @@ Includes link to 2006 article.
 _Computational thinking will have become
 ingrained in everyone’s lives when words like *algorithm* and *precondition* are part of everyone’s vocabulary; when nondeterminism and garbage collection take on the meanings used by computer scientists; and when trees are drawn upside down._
 
-Aside - 'feedback' was an electronic engineering term in the 1930s, but now has a similar meaning in education and management.[Harold Stephen Black](https://en.wikipedia.org/wiki/Harold_Stephen_Black)
+### Aside
+
+_Feedback_ was an electronic engineering term in the 1930s, but now has a similar meaning in education and management.[Harold Stephen Black](https://en.wikipedia.org/wiki/Harold_Stephen_Black)
 
 
 ## Naomi Alderman, 2015 [Ways of thinking](https://www.bbc.co.uk/programmes/b05pl2rx)  
