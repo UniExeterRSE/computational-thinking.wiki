@@ -2,6 +2,9 @@
 
 [Rapid prototyping: Sketching](https://www.youtube.com/embed/JMjozqJS44M?start=73&end=171)
 
+## Visualising software architecture
+
+[The C4 model](https://c4model.com/)
 
 ## Domain driven design
 
