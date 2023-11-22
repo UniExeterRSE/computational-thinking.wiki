@@ -1,13 +1,20 @@
 # Computational thinking resources
 
 ## Jeannette M Wing, 2016 [Computational thinking 10 years later](https://www.microsoft.com/en-us/research/blog/computational-thinking-10-years-later/) 
-Includes link to 2006 article.
 
 _Computational thinking involves solving problems, designing systems, and understanding human
 behavior, by drawing on the concepts fundamental
 to computer science. Computational thinking
 includes a range of mental tools that reflect the
 breadth of the field of computer science._
+
+Includes link to 2006 article.
+
+_Computational thinking will have become
+ingrained in everyone’s lives when words like *algorithm* and *precondition* are part of everyone’s vocabulary; when nondeterminism and garbage collection take on the meanings used by computer scientists; and when trees are drawn upside down._
+
+Aside - 'feedback' was an electronic engineering term in the 1930s, but now has a similar meaning in education and management.[Harold Stephen Black](https://en.wikipedia.org/wiki/Harold_Stephen_Black)
+
 
 ## Naomi Alderman, 2015 [Ways of thinking](https://www.bbc.co.uk/programmes/b05pl2rx)  
 AUDIO
