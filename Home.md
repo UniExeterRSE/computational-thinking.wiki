@@ -15,7 +15,7 @@ ingrained in everyone’s lives when words like *algorithm* and *precondition* a
 
 ### Aside
 
-_Feedback_ was an electronic engineering term in the 1930s, but now has a similar meaning in education and management. See [Harold Stephen Black](https://en.wikipedia.org/wiki/Harold_Stephen_Black)
+_Feed-back_ was an electronic engineering term in the 1930s, but now has a similar meaning in education and management. See [Harold Stephen Black](https://en.wikipedia.org/wiki/Harold_Stephen_Black) [Stabilized Feed-back Amplifiers](https://ieeexplore.ieee.org/document/740032)
 
 
 ## Naomi Alderman, 2015 [Ways of thinking](https://www.bbc.co.uk/programmes/b05pl2rx)  
